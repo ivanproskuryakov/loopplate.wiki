@@ -1,0 +1,1 @@
+`0.0.0.0 dev.loopplate.com` added to `/etc/hosts` will add some meaning to URLs, where "dev.loopplate.com" is default domain for dev environment.
